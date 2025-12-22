@@ -134,3 +134,11 @@ dist
 
 # OS generated files
 Thumbs.db
+
+# env
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.local.env
